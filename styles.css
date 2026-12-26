@@ -1,2 +1,95 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:#222;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55}.page{width:min(1080px,calc(100% - 40px));margin:0 auto;padding:55px 0 75px}.paper-header{text-align:center}.paper-header h1{font-size:34px;line-height:1.18;margin:0 auto 12px;font-weight:700;letter-spacing:-.6px}.paper-header h2{font-size:21px;margin:0 0 17px;font-weight:700}.authors{font-size:17px;line-height:1.7;margin:0}.authors a{color:#0645ad;text-decoration:none}.authors sup{font-size:11px}.affiliations{font-size:14px;line-height:1.7;margin:12px 0 2px}.notes{font-size:13px;margin:0;color:#666}.media{width:100%;margin:30px auto}.media img{display:block;width:100%;height:auto}.teaser{margin-top:36px}.links{text-align:center;margin:28px 0 36px}.links a{display:inline-block;margin:0 5px;padding:8px 15px;background:#f0f0f0;color:#0645ad;border-radius:4px;text-decoration:none;font-weight:600;font-size:15px}.links a:hover{background:#e2e8f5}.links small{font-size:12px;margin-left:3px}.claim{text-align:center;font-size:21px;line-height:1.4;margin:0 auto 50px;max-width:900px;font-weight:700}.content-section{margin:0 0 53px}.content-section>h3{font-size:27px;margin:0 0 18px;line-height:1.2}.content-section p{margin:0 0 16px;text-align:justify}.content-section p:last-child{margin-bottom:0}.content-section b{font-weight:700}.section-intro{color:#555}.video-group-title{font-size:20px;margin:31px 0 0;padding-top:4px}.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:15px}.simulation-grid{grid-template-columns:repeat(2,1fr);max-width:calc(66.666% - 7px)}.video-grid video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#eef1f5;border:1px solid #ddd}.video-grid h4{font-size:16px;margin:9px 0 0;text-align:center}.two-column{display:grid;grid-template-columns:1fr 1fr;gap:24px}.two-column>div{padding:20px 22px;border:1px solid #ddd;border-radius:5px;background:#fafafa}.two-column h4{font-size:18px;margin:0 0 5px}.two-column p{text-align:left;margin:0}.content-section pre{background:#f6f6f6;border:1px solid #e0e0e0;border-radius:4px;padding:20px;overflow:auto;font:13px/1.55 'SFMono-Regular',Consolas,monospace}footer{text-align:center;border-top:1px solid #eee;padding-top:25px;color:#777;font-size:13px}footer a{color:#0645ad;text-decoration:none}@media(max-width:720px){.page{width:calc(100% - 28px);padding-top:32px}.paper-header h1{font-size:25px}.paper-header h1 br{display:none}.paper-header h2{font-size:18px}.authors{font-size:14px}.affiliations{font-size:12px}.claim{font-size:18px;margin-bottom:40px}.content-section>h3{font-size:24px}.video-grid,.simulation-grid,.two-column{grid-template-columns:1fr;max-width:none}.media{margin:22px auto}.teaser{overflow-x:auto}.teaser img{min-width:700px}.links a{margin:3px}.content-section p{text-align:left}}
-.simulation-grid{margin-left:auto;margin-right:auto}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0;
+  background: white;
+  color: #202833;
+  font: 16px/1.6 Arial, Helvetica, sans-serif;
+}
+.page { width: min(1080px, 100% - 48px); margin: auto; padding: 48px 0; }
+.paper-header, .links, footer { text-align: center; }
+h1, h2, h3, h4, p { margin: 0; }
+h1 {
+  font-size: clamp(26px, 3.2vw, 36px);
+  line-height: 1.18;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.authors { margin-top: 16px; font-size: 17px; line-height: 1.75; }
+.authors span, .affiliations span { display: inline-block; }
+.authors sup, .affiliations sup { font-size: .68em; line-height: 0; color: #1e5695; }
+.affiliations { margin: 10px auto 4px; color: #465364; font-size: 14px; }
+.affiliations span { margin: 0 6px; text-wrap: balance; }
+.affiliations sup { margin-right: 3px; }
+.notes, footer { font-size: 13px; color: #586575; }
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 24px 0 36px; }
+.links a {
+  padding: 8px 16px;
+  background: #eff4fa;
+  color: #174e8c;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 15px;
+}
+.links a:hover, .links a:focus-visible { background: #dce8f7; }
+.media { margin: 24px auto; }
+.media a { display: block; cursor: zoom-in; }
+.media img { display: block; width: 100%; height: auto; }
+.teaser .teaser-right { display: none; }
+.download { color: #174e8c; font-weight: bold; text-underline-offset: 3px; }
+figcaption { margin: 18px auto 0; color: #465364; font-size: 15px; }
+.claim {
+  max-width: 880px;
+  font-size: 21px;
+  font-weight: bold;
+  color: inherit;
+  text-align: center;
+  text-wrap: balance;
+  line-height: 1.4;
+  margin-top: 26px;
+}
+.content-section { margin: 52px 0; }
+h2 { font-size: 27px; margin: 0 0 18px; line-height: 1.2; }
+h3 { font-size: 20px; margin: 24px 0 8px; }
+.content-section p + p { margin-top: 16px; }
+.setup { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 36px; }
+.setup .media { margin: 0; }
+.video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 15px; }
+.simulation-grid { grid-template-columns: repeat(2, 1fr); max-width: calc(66.666% - 7px); margin-inline: auto; }
+.video-grid video { display: block; width: 100%; aspect-ratio: 1452 / 1080; background: #eef1f5; }
+.video-grid h4 { font-size: 16px; margin-top: 9px; text-align: center; }
+pre {
+  background: #f6f8fa;
+  border: 1px solid #e0e6ee;
+  border-radius: 5px;
+  padding: 20px;
+  overflow: auto;
+  font: 14px/1.55 'SFMono-Regular', Consolas, monospace;
+}
+footer { border-top: 1px solid #eee; padding-top: 25px; }
+footer a { color: #174e8c; text-decoration: none; }
+
+@media (max-width: 850px) {
+  .setup { grid-template-columns: 1fr; gap: 18px; }
+  .setup .media { max-width: 540px; margin: auto; }
+  .authors br { display: none; }
+}
+@media (max-width: 720px) {
+  .page { width: calc(100% - 32px); padding: 30px 0; }
+  .authors { font-size: 15px; }
+  .affiliations { font-size: 13px; }
+  .links { gap: 5px; margin: 20px 0 24px; }
+  .links a { padding: 9px 6px; font-size: 14px; }
+  .media { margin: 18px auto; }
+  /* Stack the two pairs of panels from the wide paper figure. */
+  .teaser img { aspect-ratio: 2.16; object-fit: cover; object-position: left; }
+  .teaser .teaser-right { display: block; aspect-ratio: 2.27; object-position: right; margin-top: 12px; }
+  .claim { font-size: 18px; margin-top: 18px; }
+  .content-section { margin: 36px 0; }
+  h2 { font-size: 24px; }
+  .video-grid { grid-template-columns: 1fr; max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
