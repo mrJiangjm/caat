@@ -64,7 +64,8 @@ pre {
   border: 1px solid #e0e6ee;
   border-radius: 5px;
   padding: 20px;
-  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
   font: 14px/1.55 'SFMono-Regular', Consolas, monospace;
 }
 footer { border-top: 1px solid #eee; padding-top: 25px; }
